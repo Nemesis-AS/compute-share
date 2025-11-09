@@ -34,7 +34,7 @@ export default function Landing() {
               <Cpu className="w-5 h-5" />
             </div>
             <span className="text-xl font-bold bg-gradient-to-r from-purple-400 to-blue-400 bg-clip-text text-transparent">
-              Solana Compute
+              ComputeShare
             </span>
           </div>
           <div className="hidden md:flex space-x-8">
@@ -458,7 +458,7 @@ console.log('Job ID:', job.id);`}
                 <div className="w-8 h-8 bg-gradient-to-br from-purple-500 to-blue-500 rounded-lg flex items-center justify-center">
                   <Cpu className="w-5 h-5" />
                 </div>
-                <span className="text-xl font-bold">Solana Compute</span>
+                <span className="text-xl font-bold">ComputeShare</span>
               </div>
               <p className="text-gray-400 text-sm">
                 Compute belongs to everyone.
@@ -545,7 +545,7 @@ console.log('Job ID:', job.id);`}
           </div>
 
           <div className="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-gray-400 text-sm">
-            <p>© 2024 Solana Compute Market. All rights reserved.</p>
+            <p>© 2024 ComputeShare Market. All rights reserved.</p>
             <div className="flex space-x-6 mt-4 md:mt-0">
               <a href="#" className="hover:text-purple-400 transition">
                 Twitter
