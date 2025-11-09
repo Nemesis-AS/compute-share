@@ -1,0 +1,24 @@
+[package]
+name = "job-worker"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { version = "1.36", features = ["macros", "rt-multi-thread", "fs"] }
+bollard = { version = "0.14", features = ["chrono"] }
+warp = "0.3"
+futures = "0.3"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+reqwest = { version = "0.11", features = ["json", "multipart", "stream"] }
+walkdir = "2.3"
+tokio-util = "0.7"
+bytes = "1"
+env_logger = "0.10"
+log = "0.4"
+anyhow = "1.0"
+winapi = { version = "0.3.9", features = ["winerror"] }
+uuid = { version = "1.18.1", features = ["v4"]}
+dotenvy = "0.15.7"
+tokio-tungstenite = "0.21.0"
+url = "2.5.7"
